@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Agrinho 2026</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#baf78b;
+    color:#000000;
+    line-height:1.6;
+}
+
+/* MENU */
+
+nav{
+    background:#246127;
+    padding:15px;
+    position:sticky;
+    top:0;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    color:rgb(75, 18, 18);
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffffff;
+}
+
+/* CAPA */
+
+header{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.5),
+    rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1500937386664-56d1dfef3854');
+    
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+header h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+header p{
+    font-size:22px;
+}
+
+/* SEÇÕES */
+
+section{
+    padding:60px 10%;
+}
+
+section h2{
+    color:#2e7d32;
+    margin-bottom:20px;
+    font-size:35px;
+}
+
+/* CARDS */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* GALERIA */
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:15px;
+}
+
+.galeria img{
+    width:100%;
+    border-radius:15px;
+    height:250px;
+    object-fit:cover;
+}
+
+/* FRASE */
+
+.frase{
+    background:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:50px;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* RODAPÉ */
+
+footer{
+    background:#1b5e20;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVO */
+
+@media(max-width:768px){
+
+header h1{
+    font-size:35px;
+}
+
+header p{
+    font-size:18px;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+
+<nav>
+<ul>
+<li><a href="#introducao">Introdução</a></li>
+<li><a href="#agro">O Agro</a></li>
+<li><a href="#sustentabilidade">Sustentabilidade</a></li>
+<li><a href="#tecnologia">Tecnologia</a></li>
+<li><a href="#galeria">Galeria</a></li>
+</ul>
+</nav>
+
+<!-- CAPA -->
+
+<header>
+
+<div>
+
+<h1>Agro forte, futuro sustentável Agrinho 2026 </h1>
+
+<p>
+Produção no Paraná 
+</p>
+
+</div>
+
+</header>
+
+<!-- INTRODUÇÃO -->
+
+<section id="introducao">
+
+<h2>Introdução</h2>
+
+<p>
+
+    O agronegócio representa cerca de 35% do PIB do Paraná e destaca-se como o estado com maior industrialização agroindustrial e cooperativismo do Brasil
+</p>
+
+</section>
+
+<!-- O AGRO -->
+
+<section id="agro">
+
+<h2>O Agro e sua Importância</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Produção de Alimentos</h3
+<p>
+    O agronegócio paranaense é um dos motores da produção de alimentos no Brasil. O estado é o segundo maior produtor nacional de grãos e líder absoluto na produção de alimentos orgânicos da agricultura familiar, além de se destacar nacionalmente na pecuária.
+</p>
+</div>
+
+<div class="card">
+<h3>Economia</h3>
+<p> Produção de Grãos: O Paraná é o segundo maior produtor de soja do Brasil (com colheitas que ultrapassam 18 milhões de toneladas) e responde por grande parte da safra nacional de milho, feijão e trigo
+
+</p>
+</div>
+
+<div class="card">
+<h3>Tecnologia</h3>
+<p
+Máquinas modernas e sistemas inteligentes ajudam na produtividade agrícola.
+</p>O agronegócio no Paraná é referência nacional na integração com a inovação. O estado utiliza alta tecnologia no campo—como inteligência artificial, drones, robôs de capina e agricultura de precisão—para elevar a produtividade, a sustentabilidade e a competitividade das lavouras.
+</div>
+
+</div>
+
+</section>
+
+<!-- SUSTENTABILIDADE -->
+
+<section id="sustentabilidade">
+
+<h2>Sustentabilidade no Campo</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Preservação da Água</h3>
+<p>
+    O agronegócio paranaense atua fortemente na preservação da água por meio de políticas públicas e privadas. Destacam-se o Programa Estadual de Segurança Hídrica na Agricultura e o projeto de proteção de microbacias do IDR-Paraná e da Sanepar, que visam a conservação do solo, o plantio de mata ciliar e a proteção de nascentes.
+
+</p>
+</div>
+
+<div class="card">
+<h3>Proteção do Solo</h3>
+<p>
+    O agronegócio paranaense é pioneiro e referência nacional em conservação, destacando-se como o único Estado do Brasil com legislação específica sobre o uso e a proteção do solo (Lei Estadual nº 8.014/1984). As práticas visam combater a erosão, evitar perdas de nutrientes e garantir a sustentabilidade a longo prazo
+</p>
+</div>
+
+<div class="card">
+<h3>Reflorestamento 
+    <p> O Paraná possui mais de 1,1 milhão de hectares de florestas plantadas (principalmente pinus e eucalipto), movimentando bilhões e gerando milhares de empregos. No entanto, o estado enfrenta um déficit anual de 47 mil hectares na produção de madeira. O setor integra cada vez mais o agronegócio, gerando alta produtividade, proteção climática e diversificação de renda.</p>
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TECNOLOGIA -->
+
+<section id="tecnologia">
+
+<h2>Tecnologias Sustentáveis</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Energia Solar</h3>
+<p> 
+    A energia solar no agronegócio paranaense reduziu drasticamente os custos de produção em setores como avicultura, suinocultura e hidroponia. 
+</p>
+</div>
+
+<div class="card">
+<h3>Drones Agrícolas</h3>
+<p>
+Os drones ajudam no monitoramento das plantações com maior eficiência.
+</p>
+</div>
+
+<div class="card">
+<h3>Irrigação Inteligente</h3>
+<p>
+    O agronegócio paranaense tem investido pesado na modernização das lavouras com sistemas de irrigação inteligentes.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- FRASE -->
+
+<div class="frase">
+
+“Cuidar da natureza é garantir o futuro das próximas gerações.”
+
+</div>
+
+<!-- GALERIA -->
+
+<section id="galeria">
+
+<h2>Galeria</h2>
+
+<div class="galeria">
+
+<img src="/tmp/guest-lnxlps/Downloads/Snoopy granjero.jpeg">
+
+<img src="/tmp/guest-lnxlps/Downloads/_.jpeg">
+
+<img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e">
+
+</div>
+
+</section>
+
+<!-- CONCLUSÃO -->
+
+<section>
+
+<h2>Conclusão</h2>
+
+<p>
+    Em suma, o agro paranaense vai muito além da produção de commodities. Ele é altamente industrializado e diversificado, operando como "supermercado" não só para o Brasil, mas para diversos países da Ásia e Europa. Sua modernização, conectividade e investimentos contínuos em defesa sanitária asseguram sua competitividade, exigindo apenas resiliência face às oscilações logísticas e de comércio exterior.v
+
+</p>
+
+</section>
+
+<!-- RODAPÉ -->
+
+<footer>
+
+<p>
+Projeto Agrinho 2026 | Educação e Sustentabilidade
+</p>
+
+</footer>
+
+</body>
+</html>
